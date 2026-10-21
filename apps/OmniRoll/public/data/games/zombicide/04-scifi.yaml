@@ -1,0 +1,73 @@
+# https://www.zombicide.com/scifi-zombicide-products/
+# https://boardgamegeek.com/boardgame/248065/zombicide-invader
+#
+# Design notes:
+#
+# There are several kinds:
+# * Survivor
+#   * Custom property `type` (string): `soldier`, `civilian`
+#   * Custom property `green_squad` (boolean, optional)
+# * Mission:
+#   * Custom property `difficulty` (number): `0` (tutorial), `1` (easy), `2` (medium), `3` (hard), `4` (very hard)
+#   * Custom property `duration` (number, in minutes)
+#   * Custom property `minSurvivors` (number, optional)
+#   * Custom property `maxSurvivors` (number, optional)
+#   * Feature `campaign`
+#
+key: "zombicide-scifi"
+name: "Zombicide Sci-Fi"
+
+sets:
+- include: "./04-01-invader.yaml"
+
+
+randomizers:
+
+- key: "default"
+  name: "Default"
+  variables:
+  - key: "survivors"
+    name: "# of survivors"
+    type: "integer"
+    min: 1
+    max: 12
+    default: 6
+  - key: "difficulty"
+    name: "Difficulty"
+    type: "range"
+    min: 0
+    max: 4
+  - key: "duration"
+    name: "Duration"
+    type: "range"
+    min: 0
+    max: 600
+  - key: "check_survivors"
+    name: "Check survivor count?"
+    type: "boolean"
+    default: false
+  pools:
+  - key: "survivors"
+    criteria: |
+      c.kinds == "Survivor"
+  - key: "missions"
+    criteria: >-
+      c.kinds == "Mission" &&
+      c.difficulty in v.difficulty &&
+      c.duration in v.duration &&
+      (v.check_survivors && c.minSurvivors ? v.survivors >= c.minSurvivors : true) &&
+      (v.check_survivors && c.maxSurvivors ? v.survivors <= c.maxSurvivors : true)
+  groups:
+  - key: "survivors"
+    name: "Survivors"
+  - key: "mission"
+    name: "Mission"
+  slots:
+  - key: "survivors"
+    group: "survivors"
+    count: |
+      v.survivors
+    pool: "survivors"
+  - key: "mission"
+    group: "mission"
+    pool: "missions"

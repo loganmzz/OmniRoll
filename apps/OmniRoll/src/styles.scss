@@ -153,6 +153,9 @@
   .p-card {
     @apply outline flex items-center justify-center;
   }
+  .p-card .card-content {
+    @apply text-center;
+  }
 
   .p-card .link {
     @apply hover:animate-pulse hover:text-[var(--p-highlight-focus-color)];

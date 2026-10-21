@@ -344,7 +344,7 @@ export class CompiledComponent implements CompiledElement {
       errors.addError(new DataError(location.child('components'), `Components should be an object (${typeof spec.components})`));
     } else {
       for (const kind in spec.components) {
-        const specComponents = spec.components[kind];
+        const specComponents = spec.components[kind] ?? [];
         const kindLocation = location.index('components', kind);
         for (const [componentIndex, specComponent] of specComponents.entries()) {
           const componentLocation = kindLocation.index('', [componentIndex, specComponent.key]);

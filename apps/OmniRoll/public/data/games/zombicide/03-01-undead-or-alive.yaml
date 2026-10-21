@@ -1,0 +1,486 @@
+# https://www.zombicide.com/western-zombicide-products/
+# https://boardgamegeek.com/boardgame/331224/zombicide-undead-or-alive
+key: "01-s1"
+name: "S1 Undead or Alive"
+
+sets:
+# https://boardgamegeek.com/boardgame/331224/zombicide-undead-or-alive
+- key: "01-undead-or-alive"
+  name: "Undead or Alive (UoA)"
+  components:
+    Survivor:
+    - key: "s-01-carl"
+      name: "Carl (UoA)"
+      properties:
+        class: "brawler"
+    - key: "s-01-conception"
+      name: "Conception (UoA)"
+      properties:
+        class: "faithful"
+    - key: "s-01-hanna"
+      name: "Hanna (UoA)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-henry"
+      name: "Henry (UoA)"
+      properties:
+        class: "brawler"
+    - key: "s-01-jeb"
+      name: "Jeb (UoA)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-jimmy"
+      name: "Jimmy (UoA)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-kassey"
+      name: "Kassey (UoA)"
+      properties:
+        class: "brawler"
+    - key: "s-01-may"
+      name: "May (UoA)"
+      properties:
+        class: "brawler"
+    - key: "s-01-meg"
+      name: "Meg (UoA)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-molly"
+      name: "Molly (UoA)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-pablito"
+      name: "Pablito (UoA)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-thomas"
+      name: "Thomas (UoA)"
+      properties:
+        class: "faithful"
+    - key: "s-01-trixie"
+      name: "Trixie (UoA)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-turner"
+      name: "Turner (UoA)"
+      properties:
+        class: "gunslinger"
+    Mission:
+    - key: "m-01-uoa-00-facing-zombies"
+      name: "UoA 00 Facing Zombies"
+      properties:
+        difficulty: 1
+        duration: 10
+        class_limitations: []
+    - key: "m-01-uoa-01-the-bandwagon"
+      name: "UoA 01 The Bandwagon"
+      properties:
+        difficulty: 1
+        duration: 25
+        class_limitations: []
+    - key: "m-01-uoa-02-zombie-train"
+      name: "UoA 02 Zombie Train"
+      properties:
+        difficulty: 1
+        duration: 35
+        class_limitations: ["brawler"]
+    - key: "m-01-uoa-03-family-business"
+      name: "UoA 03 Family Business"
+      properties:
+        difficulty: 1
+        duration: 35
+        class_limitations: ["faithful", "gunslinger"]
+    - key: "m-01-uoa-04-be-quick-or-be-dead"
+      name: "UoA 04 Be Quick or Be Dead"
+      properties:
+        difficulty: 2
+        duration: 45
+        class_limitations: ["townsfolk"]
+    - key: "m-01-uoa-05-getting-out-of-town"
+      name: "UoA 05 Getting Out of Town"
+      properties:
+        difficulty: 2
+        duration: 25
+        class_limitations: ["townsfolk"]
+    - key: "m-01-uoa-06-blowing-up-the-mine"
+      name: "UoA 06 Blowing Up the Mine"
+      properties:
+        difficulty: 2
+        duration: 35
+        class_limitations: ["gunslinger"]
+    - key: "m-01-uoa-07-the-last-station"
+      name: "UoA 07 The Last Station"
+      properties:
+        difficulty: 3
+        duration: 50
+        class_limitations: ["faithful", "townsfolk"]
+    - key: "m-01-uoa-08-brothers-keepers"
+      name: "UoA 08 Brother's Keepers"
+      properties:
+        difficulty: 3
+        duration: 35
+        class_limitations: ["faithful"]
+    - key: "m-01-uoa-09-rolling-up-our-sleeves"
+      name: "UoA 09 Rolling Up Our Sleeves"
+      properties:
+        difficulty: 4
+        duration: 50
+        class_limitations: ["brawler", "faithful"]
+    - key: "m-01-uoa-10-pillars-of-faith"
+      name: "UoA 10 Pillars of Faith"
+      properties:
+        difficulty: 4
+        duration: 35
+        class_limitations: ["faithful"]
+# https://boardgamegeek.com/boardgame/341483/zombicide-dead-west
+- key: "01-dead-west"
+  name: "Dead West (DW)"
+  components:
+    Survivor:
+    - key: "s-01-billy-the-kid"
+      name: "Billy the Kid (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-grayson"
+      name: "Grayson (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-raines"
+      name: "Raines (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-mika"
+      name: "Mika (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-jesse-james"
+      name: "Jesse James (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-butch-cassidy"
+      name: "Butch Cassidy (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-father-luke"
+      name: "Father Luke (DW)"
+      properties:
+        class: "faithful"
+    - key: "s-01-prof-fletcher"
+      name: "Prof. Fletcher (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-hank"
+      name: "Hank (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-sheriff-earp"
+      name: "Sheriff Earp (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-kopehe"
+      name: "Kopehe (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-janie"
+      name: "Janie (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-doc-holliday"
+      name: "Doc Holliday (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-robb"
+      name: "Robb (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-wild-bill"
+      name: "Wild Bill (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-april"
+      name: "April (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-weiser"
+      name: "Weiser (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-garth"
+      name: "Garth (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-sister-grace"
+      name: "Sister Grace (DW)"
+      properties:
+        class: "faithful"
+    - key: "s-01-martin"
+      name: "Martin (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-woods"
+      name: "Woods (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-eli"
+      name: "Eli (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-vina"
+      name: "Vina (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-wolfe"
+      name: "Wolfe (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-miguel"
+      name: "Miguel (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-lilith"
+      name: "Lilith (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-tripps"
+      name: "Tripps (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-connie"
+      name: "Connie (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-benji"
+      name: "Benji (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-maybelle"
+      name: "Maybelle (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-itsa"
+      name: "Itsa (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-charles"
+      name: "Charles (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-monica"
+      name: "Monica (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-cheii"
+      name: "Cheii (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-clint"
+      name: "Clint (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-ruby"
+      name: "Ruby (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-naabaahii"
+      name: "Naabaahii (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-kristof"
+      name: "Kristof (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-bloody-mary"
+      name: "'Bloody' Mary (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-the-nameless"
+      name: "The Nameless (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-father-winston"
+      name: "Father Winston (DW)"
+      properties:
+        class: "faithful"
+    - key: "s-01-deezba"
+      name: "Deezba (DW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-earl"
+      name: "Earl (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-rusty"
+      name: "Rusty (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-the-judge"
+      name: "The Judge (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-deeswod"
+      name: "Deeswod (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-preacher-paul"
+      name: "Preacher Paul (DW)"
+      properties:
+        class: "faithful"
+    - key: "s-01-dzani"
+      name: "Dzani (DW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-tillie"
+      name: "Tillie (DW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-hobbes"
+      name: "Hobbes (DW)"
+      properties:
+        class: "gunslinger"
+    Mission: []
+# https://boardgamegeek.com/boardgame/332411/zombicide-undead-or-alive-gears-and-guns
+- key: "01-gears-and-guns"
+  name: "Gears and Guns (G&G)"
+  components:
+    Survivor:
+    - key: "s-01-anthony"
+      name: "Anthony (G&G)"
+      properties:
+        class: "brawler"
+    - key: "s-01-bonnie"
+      name: "Bonnie (G&G)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-jean"
+      name: "Jean (G&G)"
+      properties:
+        class: "engineer"
+    - key: "s-01-lee"
+      name: "Lee (G&G)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-leonard"
+      name: "Leonard (G&G)"
+      properties:
+        class: "engineer"
+    - key: "s-01-marilyn"
+      name: "Marilyn (G&G)"
+      properties:
+        class: "engineer"
+    - key: "s-01-nikolas"
+      name: "Nikolas (G&G)"
+      properties:
+        class: "engineer"
+    - key: "s-01-nora"
+      name: "Nora (G&G)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-richard"
+      name: "Richard (G&G)"
+      properties:
+        class: "brawler"
+    - key: "s-01-thadeus"
+      name: "Thadeus (G&G)"
+      properties:
+        class: "gunslinger"
+    Mission:
+    - key: "m-01-uoa-01-fightin-words"
+      name: "UoA 01 Fightin' Words?"
+      features: ["campaign"]
+      properties:
+        difficulty: 2
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-02-a-horse-with-no-name"
+      name: "UoA 02 A Horse with No Name"
+      features: ["campaign"]
+      properties:
+        difficulty: 2
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-03-four-rusted-horses"
+      name: "UoA 03 Four Rusted Horses"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-04-the-relay-station"
+      name: "UoA 04 The Relay Station"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-05-fort-bolton"
+      name: "UoA 05 Fort Bolton"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-06-steam-rush"
+      name: "UoA 06 Steam Rush"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-07-the-sleeping-machine"
+      name: "UoA 07 The Sleeping Machine"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 60
+        class_limitations: []
+    - key: "m-01-uoa-08-rolling-up-our-sleeves"
+      name: "UoA 08 Rolling Up Our Sleeves"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 90
+        class_limitations: []
+    - key: "m-01-uoa-09-the-convoy"
+      name: "UoA 09 The Convoy"
+      features: ["campaign"]
+      properties:
+        difficulty: 4
+        duration: 90
+        class_limitations: []
+    - key: "m-01-uoa-10-release-the-pressure"
+      name: "UoA 10 Release the Pressure"
+      features: ["campaign"]
+      properties:
+        difficulty: 3
+        duration: 90
+        class_limitations: []
+# https://boardgamegeek.com/boardgame/333629/zombicide-undead-or-alive-running-wild
+- key: "01-running-wild"
+  name: "Running Wild (RW)"
+  components:
+    Survivor:
+    - key: "s-01-abbie"
+      name: "Abbie (RW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-emilia"
+      name: "Emilia (RW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-mitchell"
+      name: "Mitchell (RW)"
+      properties:
+        class: "gunslinger"
+    - key: "s-01-ollie"
+      name: "Ollie (RW)"
+      properties:
+        class: "townsfolk"
+    - key: "s-01-roberto"
+      name: "Roberto (RW)"
+      properties:
+        class: "brawler"
+    - key: "s-01-tyler"
+      name: "Tyler (RW)"
+      properties:
+        class: "townsfolk"
+    Mission: []
