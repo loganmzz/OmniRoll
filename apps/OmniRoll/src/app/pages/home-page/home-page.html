@@ -6,7 +6,7 @@
     <div class="grid">
       @for (game of items; track game.key) {
         <p-card class="link" [routerLink]="['game', game.key]">
-          <div>{{ game.name }}</div>
+          <div class="card-content">{{ game.name }}</div>
         </p-card>
       }
     </div>
