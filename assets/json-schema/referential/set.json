@@ -19,7 +19,7 @@
     "description": {
       "type": "string"
     },
-    "updated-at": {
+    "updatedAt": {
       "type": "string",
       "format": "date-time"
     },
@@ -45,10 +45,17 @@
     "components": {
       "type": "object",
       "additionalProperties": {
-        "type": "array",
-        "items": {
-          "$ref": "component.json"
-        }
+        "oneOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "array",
+            "items": {
+              "$ref": "component.json"
+            }
+          }
+        ]
       }
     }
   }

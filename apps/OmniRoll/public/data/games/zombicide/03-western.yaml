@@ -1,0 +1,97 @@
+# https://www.zombicide.com/western-zombicide-products/
+# https://boardgamegeek.com/boardgame/331224/zombicide-undead-or-alive
+#
+# Design notes:
+#
+# There are several kinds:
+# * Survivor
+#   * Custom property `class` (string): "brawler", "engineer", "faithful", "gunslinger", "townsfolk"
+# * Mission:
+#   * Custom property `difficulty` (number): `0` (tutorial), `1` (easy), `2` (medium), `3` (hard), `4` (very hard)
+#   * Custom property `duration` (number, in minutes)
+#   * Custom property `class_limitations` (class set)
+#   * Feature `campaign`
+#
+key: "zombicide-western"
+name: "Zombicide Western"
+
+sets:
+- include: "./03-01-undead-or-alive.yaml"
+
+
+randomizers:
+
+
+- key: "mission"
+  name: "Mission"
+  variables:
+  - key: "difficulty"
+    name: "Difficulty"
+    type: "range"
+    min: 1
+    max: 4
+  - key: "duration"
+    name: "Duration"
+    type: "range"
+    min: 0
+    max: 90
+  - key: "include_campaign_missions"
+    name: "Include campaign missions?"
+    type: "boolean"
+    default: false
+  pools:
+  - key: "missions"
+    criteria: >-
+      c.kinds == "Mission" &&
+      c.difficulty in v.difficulty &&
+      c.duration in v.duration &&
+      (v.include_campaign_missions ? true : !("campaign" in c.features))
+  slots:
+  - key: "mission"
+    pool: "missions"
+
+
+- key: "survivors"
+  name: "Survivors"
+  variables:
+  - key: "survivors"
+    name: "# of survivors"
+    type: "integer"
+    default: 6
+    min: 1
+    max: 12
+  - key: "brawler"
+    name: "Brawler?"
+    type: "boolean"
+    default: true
+  - key: "engineer"
+    name: "Engineer?"
+    type: "boolean"
+    default: true
+  - key: "faithful"
+    name: "Faithful?"
+    type: "boolean"
+    default: true
+  - key: "gunslinger"
+    name: "Gunslinger?"
+    type: "boolean"
+    default: true
+  - key: "townsfolk"
+    name: "Townsfolk?"
+    type: "boolean"
+    default: true
+  pools:
+   - key: "survivors"
+     criteria: >-
+       c.kinds == "Survivor" &&
+       (v.brawler || "brawler" != c.class) &&
+       (v.engineer || "engineer" != c.class) &&
+       (v.faithful || "faithful" != c.class) &&
+       (v.gunslinger || "gunslinger" != c.class) &&
+       (v.townsfolk || "townsfolk" != c.class)
+  slots:
+  - key: "survivors"
+    pool: "survivors"
+    count: |
+      v.survivors
+
