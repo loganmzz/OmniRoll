@@ -1,5 +1,17 @@
 # https://www.zombicide.com/western-zombicide-products/
 # https://boardgamegeek.com/boardgame/331224/zombicide-undead-or-alive
+#
+# Design notes:
+#
+# There are several kinds:
+# * Survivor
+#   * Custom property `class` (string): "brawler", "engineer", "faithful", "gunslinger", "townsfolk"
+# * Mission:
+#   * Custom property `difficulty` (number): `0` (tutorial), `1` (easy), `2` (medium), `3` (hard), `4` (very hard)
+#   * Custom property `duration` (number, in minutes)
+#   * Custom property `class_limitations` (class set)
+#   * Feature `campaign`
+#
 key: "zombicide-western"
 name: "Zombicide Western"
 
