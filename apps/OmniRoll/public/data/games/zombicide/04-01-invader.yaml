@@ -12,17 +12,95 @@ sets:
     Survivor:
     - key: "s-01-baraka"
       name: "Sgt. Baraka"
+      properties:
+        type: "soldier"
     - key: "s-01-cole"
       name: "Cole Hill"
+      properties:
+        type: "civilian"
     - key: "s-01-jared"
       name: "Cpt. Jared Connor"
+      properties:
+        type: "soldier"
     - key: "s-01-magnus"
       name: "Lt. Magnus Berg"
+      properties:
+        type: "soldier"
     - key: "s-01-mitsuki"
       name: "Mitsuki"
+      properties:
+        type: "civilian"
     - key: "s-01-vivian"
       name: "Dr. Vivian Rigby"
+      properties:
+        type: "civilian"
     Mission:
+    - key: "m-01-inv-00-breach"
+      name: "Inv 00 Breach!"
+      properties:
+        difficulty: 1
+        duration: 30
+        minSurvivors: 6
+    - key: "m-01-inv-01-gathering-forces"
+      name: "Inv 01 Gathering Forces"
+      properties:
+        difficulty: 1
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-inv-02-rock-n-rolly"
+      name: "Inv 02 Rock'n Rolly"
+      properties:
+        difficulty: 1
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-inv-03-the-rearguard"
+      name: "Inv 03 The Rearguard"
+      properties:
+        difficulty: 1
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-inv-04-the-engineers"
+      name: "Inv 04 The Engineers"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-inv-05-arms-race"
+      name: "Inv 05 Arms Race"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-inv-06-playing-with-fire"
+      name: "Inv 06 Playing with Fire"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-inv-07-xenium-burger"
+      name: "Inv 07 Xenium Burger"
+      properties:
+        difficulty: 3
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-inv-08-code-orange"
+      name: "Inv 08 Code Orange"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-inv-09-uninvited-guests"
+      name: "Inv 09 Uninvited Guests"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-inv-10-back-to-the-roots"
+      name: "Inv 10 Back to the Roots"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
 
 
 # https://boardgamegeek.com/boardgame/250843/zombicide-invader-black-ops
@@ -32,17 +110,89 @@ sets:
     Survivor:
     - key: "s-01-andrei"
       name: "Lt. Andrei Khaslik"
+      properties:
+        type: "soldier"
     - key: "s-01-fiona"
       name: "Lt. Fiona Grimes"
+      properties:
+        type: "soldier"
     - key: "s-01-jean"
       name: "Cpt. Jean Dubreil"
+      properties:
+        type: "soldier"
     - key: "s-01-kyle"
       name: "Lt. Kyle Harker"
+      properties:
+        type: "soldier"
     - key: "s-01-maria"
       name: "Lt. Maria Rojas"
+      properties:
+        type: "soldier"
     - key: "s-01-solomon"
       name: "Lt. Solomon Bockaire"
+      properties:
+        type: "soldier"
     Mission:
+    - key: "m-01-bo-01-in-invaded-territory"
+      name: "BO 01 In Invaded Territory"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-bo-02-agents-provocateurs"
+      name: "BO 02 Agents Provocateurs"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-bo-03-operation-specter-strike"
+      name: "BO 03 Operation Specter Strike"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-bo-04-the-xeno-files"
+      name: "BO 04 The Xeno-Files"
+      properties:
+        difficulty: 2
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-bo-05-separated-out"
+      name: "BO 05 Separated Out"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-bo-06-xenium-flowers"
+      name: "BO 06 Xenium Flowers"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-bo-07-power-drop"
+      name: "BO 07 Power Drop"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-bo-08-operation-bad-seed"
+      name: "BO 08 Operation Bad Seed"
+      properties:
+        difficulty: 4
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-bo-09-operation-black-dawn"
+      name: "BO 09 Operation Black Dawn"
+      properties:
+        difficulty: 3
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-bo-10-reversing-roles"
+      name: "BO 10 Reversing Roles"
+      properties:
+        difficulty: 4
+        duration: 90
+        minSurvivors: 6
 
 
 # https://boardgamegeek.com/boardgame/251723/zombicide-dark-side
@@ -52,17 +202,101 @@ sets:
     Survivor:
     - key: "s-01-drake"
       name: "Lt. Comd. Ingo \"Drake\" Drache"
+      properties:
+        type: "soldier"
+        green_squad: true
     - key: "s-01-miles"
       name: "Tpr. Miles Siqueira"
+      properties:
+        type: "soldier"
+        green_squad: true
     - key: "s-01-miranda"
       name: "Capt. Miranda Boone"
+      properties:
+        type: "soldier"
+        green_squad: true
     - key: "s-01-radka"
       name: "Tpr. Radka Srisati"
+      properties:
+        type: "soldier"
+        green_squad: true
     - key: "s-01-reese"
       name: "MSgt. Victoria Reese"
+      properties:
+        type: "soldier"
+        green_squad: true
     - key: "s-01-umkos"
       name: "Tpr. Kaav Umkos"
+      properties:
+        type: "soldier"
+        green_squad: true
     Mission:
+    - key: "m-01-ds-00-they-came-from-below"
+      name: "DS 00 They Came From Below"
+      properties:
+        difficulty: 1
+        duration: 45
+        minSurvivors: 6
+    - key: "m-01-ds-01-recovery-operation"
+      name: "DS 01 Recovery Operation"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-ds-02-steps-in-the-dark"
+      name: "DS 02 Steps in the Dark"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-ds-03-pit-fighters"
+      name: "DS 03 Pit Fighters"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-ds-04-hard-reset"
+      name: "DS 04 Hard Reset"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-ds-05-gallants-book"
+      name: "DS 05 Gallant's Book"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-ds-06-paths-to-the-dark"
+      name: "DS 06 Paths to the Dark"
+      properties:
+        difficulty: 3
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-ds-07-player-killer"
+      name: "DS 07 Player Killer"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-ds-08-under-pressure"
+      name: "DS 08 Under Pressure"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-ds-09-power-display"
+      name: "DS 09 Power Display"
+      properties:
+        difficulty: 3
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-ds-10-demo-squad"
+      name: "DS 10 Demo Squad"
+      properties:
+        difficulty: 3
+        duration: 120
+        minSurvivors: 6
 
 
 # https://boardgamegeek.com/boardgame/259337/zombicide-invader-plague-gang-survivor-pack
@@ -72,14 +306,24 @@ sets:
     Survivor:
     - key: "s-01-carmen"
       name: "Carmen Sunyer"
+      properties:
+        type: "civilian"
     - key: "s-01-finn"
       name: "Finn Bartoo"
+      properties:
+        type: "civilian"
     - key: "s-01-macintyre"
       name: "Tuck MacIntyre"
+      properties:
+        type: "civilian"
     - key: "s-01-pat"
       name: "Pat Fieser"
+      properties:
+        type: "civilian"
     - key: "s-01-sydney"
       name: "Sydney Hills"
+      properties:
+        type: "civilian"
     Mission:
 # https://boardgamegeek.com/boardgame/259338/zombicide-invader-orphans-gang-survivor-pack
 - key: "01-orphans-gang"
@@ -88,16 +332,28 @@ sets:
     Survivor:
     - key: "s-01-baby"
       name: "Eve \"Baby\" Driver"
+      properties:
+        type: "civilian"
     - key: "s-01-clops"
       name: "Marek \"Clops\" Bakula"
+      properties:
+        type: "civilian"
     - key: "s-01-ink"
       name: "Marco \"Ink\" Rota"
+      properties:
+        type: "civilian"
     - key: "s-01-jennie"
       name: "Jennie Neige"
+      properties:
+        type: "civilian"
     - key: "s-01-goliath"
       name: "Goliath"
+      properties:
+        type: "civilian"
     - key: "s-01-wizard"
       name: "Wade \"The Wizard\" Wiggin"
+      properties:
+        type: "civilian"
     Mission:
 # https://boardgamegeek.com/boardgame/259339/zombicide-invader-kabuki-gang-survivor-pack
 - key: "01-kabuki-gang"
@@ -106,16 +362,28 @@ sets:
     Survivor:
     - key: "s-01-iemon"
       name: "Satoro \"Iemon\" Tiba"
+      properties:
+        type: "civilian"
     - key: "s-01-naosuke"
       name: "Chin \"Naosuke\" Lao"
+      properties:
+        type: "soldier"
     - key: "s-01-oiwa"
       name: "Akiko \"Oiwa\" Liu"
+      properties:
+        type: "civilian"
     - key: "s-01-samon"
       name: "Suzu \"Samon\" Tamura"
+      properties:
+        type: "civilian"
     - key: "s-01-takuetsu"
       name: "Hikaru \"Takuetsu\" Harada"
+      properties:
+        type: "civilian"
     - key: "s-01-yomoshichi"
       name: "Matsu \"Yomoshichi\" Tada"
+      properties:
+        type: "soldier"
     Mission:
 
 - key: "01-promo"
@@ -124,84 +392,232 @@ sets:
     Survivor:
     - key: "s-01-allyson"
       name: "Allyson Cardenal, Stowaway"
+      properties:
+        type: "civilian"
     - key: "s-01-butcher-carl"
       name: "\"Butcher\" Carl Steiner"
+      properties:
+        type: "civilian"
     - key: "s-01-captain-warlock"
       name: "Captain Warlock, Gentleman Space Pirate Extraordinaire"
+      properties:
+        type: "civilian"
     - key: "s-01-carlotta"
       name: "Trooper Carlotta Mendez"
+      properties:
+        type: "soldier"
     - key: "s-01-cloud"
       name: "Cloud"
+      properties:
+        type: "soldier"
     - key: "s-01-commander-amadi"
       name: "Commander Amadi Senai"
+      properties:
+        type: "soldier"
     - key: "s-01-commander-morton"
       name: "Commander Justin Morton"
+      properties:
+        type: "soldier"
     - key: "s-01-dick-2"
       name: "\"Doctor\" Dick Morton"
+      properties:
+        type: "civilian"
     - key: "s-01-doctor-falconer"
       name: "Doctor Falconer"
+      properties:
+        type: "civilian"
     - key: "s-01-doctor-stakefrieze"
       name: "Doctor Stakefrieze"
+      properties:
+        type: "civilian"
     - key: "s-01-doctor-whutt"
       name: "Doctor Whutt"
+      properties:
+        type: "civilian"
     - key: "s-01-dorian"
       name: "Zinter Alhakran \"Dorian the Grey\""
+      properties:
+        type: "civilian"
     - key: "s-01-eightball"
       name: "Specialist Igor \"Eightball\" Souza"
+      properties:
+        type: "soldier"
     - key: "s-01-emma"
       name: "Lieutenant Emma Vogel"
+      properties:
+        type: "soldier"
     - key: "s-01-feydra"
       name: "Feydra Kahl Feydra"
+      properties:
+        type: "civilian"
     - key: "s-01-fischer"
       name: "Doctor Fischer"
+      properties:
+        type: "civilian"
     - key: "s-01-frank-2"
       name: "\"Frank\", Doctor Fischer's Monster"
+      properties:
+        type: "soldier"
     - key: "s-01-gavin"
       name: "Gavin \"Greaser\" Morley"
+      properties:
+        type: "civilian"
     - key: "s-01-gold-coast-gary"
       name: "Gold Coast Gary"
+      properties:
+        type: "civilian"
     - key: "s-01-graham"
       name: "Lt Graham Hardbanks"
+      properties:
+        type: "soldier"
     - key: "s-01-hugo"
       name: "Count Hugo Harker the Vast"
+      properties:
+        type: "civilian"
     - key: "s-01-inshish-vak"
       name: "Corporal Inshish Vak"
+      properties:
+        type: "soldier"
     - key: "s-01-ix-nix-zik"
       name: "Ix-nix-zik"
+      properties:
+        type: "civilian"
     - key: "s-01-jee-hye"
       name: "Lt Jee-hye Chey"
+      properties:
+        type: "soldier"
     - key: "s-01-katie"
       name: "Lieutenant Katie Benedict"
+      properties:
+        type: "soldier"
     - key: "s-01-kilgore"
       name: "Kilgore the Headhunter"
+      properties:
+        type: "soldier"
     - key: "s-01-lara"
       name: "Lara"
+      properties:
+        type: "civilian"
     - key: "s-01-madame-singleton"
       name: "Madame Singleton"
+      properties:
+        type: "civilian"
     - key: "s-01-major-sharp"
       name: "Major Sharp"
+      properties:
+        type: "soldier"
     - key: "s-01-massimo"
       name: "Lt Massimo Tocci"
+      properties:
+        type: "soldier"
     - key: "s-01-mercedes"
       name: "Mercedes Madrid"
+      properties:
+        type: "civilian"
     - key: "s-01-morty"
       name: "Morty McCallister"
+      properties:
+        type: "civilian"
     - key: "s-01-norton"
       name: "Norton Luckless"
+      properties:
+        type: "civilian"
     - key: "s-01-nura-satar"
       name: "Commander Nura Satar"
+      properties:
+        type: "civilian"
     - key: "s-01-ook-ook"
       name: "Sergeant \"Ook Ook\" Svoboda"
+      properties:
+        type: "civilian"
     - key: "s-01-pink"
       name: "Trooper 20-16 \"Pink\""
+      properties:
+        type: "civilian"
     - key: "s-01-preacher-karl"
       name: "Preacher Karl"
+      properties:
+        type: "soldier"
     - key: "s-01-rea"
       name: "Rea \"Tank Girl\" Varela"
+      properties:
+        type: "civilian"
     - key: "s-01-richard"
       name: "Richard Kindred"
+      properties:
+        type: "civilian"
     - key: "s-01-squirrelly"
       name: "Trooper 19-82 \"Squirrelly\""
+      properties:
+        type: "civilian"
     - key: "s-01-val"
       name: "Valha'intzar'shayra \"Val\""
+      properties:
+        type: "civilian"
     Mission:
+
+# https://boardgamegeek.com/boardgame/265786/zombicide-invader-zombicide-dark-side-extras
+- key: "01-operation-persephone"
+  name: "Operation Persephone"
+  components:
+    Mission:
+    - key: "m-01-op-01-emergency-call"
+      name: "OP 01 Emergency Call"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-op-02-research-destruction"
+      name: "OP 02 R&D - Research & Destruction"
+      properties:
+        difficulty: 2
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-op-03-rising-tides"
+      name: "OP 03 Rising Tides"
+      properties:
+        difficulty: 2
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-op-04-arclight-inc-part-1"
+      name: "OP 04 Arclight Inc - Part 1"
+      properties:
+        difficulty: 2
+        duration: 120
+        minSurvivors: 6
+    - key: "m-01-op-05-arclight-inc-part-2"
+      name: "OP 05 Arclight Inc - Part 2"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-op-06-operation-persephone"
+      name: "OP 06 Operation Persephone"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-op-07-dirty-secrets"
+      name: "OP 07 Dirty Secrets"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
+    - key: "m-01-op-08-wandering-stars"
+      name: "OP 08 Wandering Stars"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-op-09-the-oasis"
+      name: "OP 09 The Oasis"
+      properties:
+        difficulty: 3
+        duration: 60
+        minSurvivors: 6
+    - key: "m-01-op-10-there-came-invaders"
+      name: "OP 10 There Came Invaders"
+      properties:
+        difficulty: 3
+        duration: 90
+        minSurvivors: 6
