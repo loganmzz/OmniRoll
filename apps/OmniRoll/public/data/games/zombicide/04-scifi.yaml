@@ -1,0 +1,21 @@
+# https://www.zombicide.com/scifi-zombicide-products/
+# https://boardgamegeek.com/boardgame/248065/zombicide-invader
+#
+# Design notes:
+#
+# There are several kinds:
+# * Survivor
+#   * Custom property `type` (string): `soldier`, `civilian`
+#   * Custom property `green_squad` (boolean, optional)
+# * Mission:
+#   * Custom property `difficulty` (number): `0` (tutorial), `1` (easy), `2` (medium), `3` (hard), `4` (very hard)
+#   * Custom property `duration` (number, in minutes)
+#   * Custom property `minSurvivors` (number, optional)
+#   * Custom property `maxSurvivors` (number, optional)
+#   * Feature `campaign`
+#
+key: "zombicide-scifi"
+name: "Zombicide Sci-Fi"
+
+sets:
+- include: "./04-01-invader.yaml"
