@@ -41,14 +41,18 @@ npm run build
 * (Optional) Deploy draft:
 
 ```bash
-npm run build &&
 npm run deploy
+```
+
+* (Optional) Deploy beta:
+
+```bash
+npm run deploy -- --configuration beta
 ```
 
 * Deploy production:
 
 ```bash
-npm run build -- --prod &&
 npm run deploy -- --prod
 ```
 

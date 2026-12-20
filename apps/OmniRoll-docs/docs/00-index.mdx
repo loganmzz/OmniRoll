@@ -4,9 +4,15 @@ slug: /
 toc_max_heading_level: 4
 ---
 
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+export const AppLink = () => {
+  const {siteConfig} = useDocusaurusContext();
+  return <a href={siteConfig.customFields.app_url}>OmniRoll</a>;
+}
+
 > One App. Every Game. Infinite Setups.
 
-**[OmniRoll](https://omniroll.netlify.app)** is a Web-based autonomous generic application to generate random setup for (close to) any boardgame:
+**<AppLink />** is a Web-based autonomous generic application to generate random setup for (close to) any boardgame:
 
 <dl>
   <dt>web-based</dt>

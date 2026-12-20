@@ -20,18 +20,32 @@
     "build": {
       "executor": "nx:run-commands",
       "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "development",
       "options": {
         "command": "docusaurus build --out-dir=../../dist/apps/OmniRoll-docs",
         "cwd": "apps/OmniRoll-docs",
         "inputs": ["{root}/docs/*.(md|mdx)", "{root}/docs/**/*.(md|mdx)"],
         "outputs": ["apps/OmniRoll-docs/build"],
         "styles": ["apps/OmniRoll-docs/src/scss/custom.scss"]
+
+      },
+      "configurations": {
+        "development": {
+          "args": ["--config", "docusaurus.development.ts"]
+        },
+        "beta": {
+          "args": ["--config", "docusaurus.beta.ts"]
+        },
+        "production": {
+          "args": ["--config", "docusaurus.production.ts"]
+        }
+
       }
     },
     "start": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "docusaurus start --no-open",
+        "command": "docusaurus start --no-open --config docusaurus.development.ts",
         "cwd": "apps/OmniRoll-docs",
         "styles": ["apps/OmniRoll-docs/src/scss/custom.scss"]
       }
@@ -53,11 +67,12 @@
     "serve": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "docusaurus serve --dir=../../dist/apps/OmniRoll-docs",
+        "command": "docusaurus serve --dir=../../dist/apps/OmniRoll-docs --config docusaurus.development.ts",
         "cwd": "apps/OmniRoll-docs"
       }
     },
     "deploy": {
+      "dependsOn": ["build"],
       "executor": "nx:run-commands",
       "options": {
         "command": "netlify deploy --site 'omniroll-docs' --filter '{projectRoot}' --dir 'dist/{projectRoot}' --no-build",
@@ -68,6 +83,9 @@
           "args": [
             "--prod"
           ]
+        },
+        "beta": {
+          "args": ["--alias", "beta"]
         }
       }
     },
