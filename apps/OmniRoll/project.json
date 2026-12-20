@@ -48,6 +48,16 @@
           ],
           "serviceWorker": "apps/OmniRoll/ngsw-config.json"
         },
+        "beta": {
+          "outputHashing": "all",
+          "fileReplacements": [
+            {
+              "replace": "apps/OmniRoll/src/environments/environment.ts",
+              "with": "apps/OmniRoll/src/environments/environment.beta.ts"
+            }
+          ],
+          "serviceWorker": "apps/OmniRoll/ngsw-config.json"
+        },
         "development": {
           "optimization": false,
           "extractLicenses": false,
@@ -91,6 +101,7 @@
       }
     },
     "deploy": {
+      "dependsOn": ["build"],
       "executor": "nx:run-commands",
       "options": {
         "command": "netlify deploy --site 'omniroll' --filter '{projectRoot}' --dir 'dist/{projectRoot}/browser' --no-build",
@@ -99,6 +110,9 @@
       "configurations": {
         "production": {
           "args": ["--prod"]
+        },
+        "beta": {
+          "args": ["--alias", "beta"]
         }
       }
     }
